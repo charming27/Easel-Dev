@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#logo{
+    width: 120px;
+    cursor: pointer;
+    padding-top: 45px;
+}
+
+#nav{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+#nav ul{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+#nav ul :hover{
+   transform: translateY(-5px); 
+}
+
+#nav ul li{
+    list-style: none;
+    font-family: sans-serif;
+    margin-top: 20px;
+    font-size: 1rem;
+    padding: 20px;
+}
+
+#nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+#nav li :hover{
+    color: rgba(230, 213, 190, 0.982);
+    transition: 0.5s;
+}
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: auto;
+/* padding: 1rem; */
+}
+
+div.hero{
+    align-items:center;
+    justify-content: center;
+    color:white;
+}
+div.hero p{
+    color:white;
+}
+
+.set-1{
+    background: url("./img/spacejoy-9M66C_w_ToM-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+
+}
+
+body{
+    background-image: url(images/jay-bhadreshwara-CmINClRG-i8-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+ 
+/* --- HERO --- */
+.shade{
+    background: rgba(0, 0, 0, 0.274);
+    width: 100%;
+    height: 100vh;
+}
+
+.hero{
+
+    color: white;
+    text-align: center;
+    padding: 6rem 0;
+    /* position: relative; */
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    inset:0;
+    background: rgba(0,0,0,0,4);
+
+}
+
+.hero-content{
+    position: relative;
+    max-width: 700px;
+    margin: auto;
+}
+
+.hero h1{
+    font-size: 2.0rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.btn{
+display: inline-block;  
+background:#7d5a50;  
+color: wheat;
+padding: 0.8rem 1.5rem;
+border-radius: 8px;
+text-decoration:none;
+transition: 0.3s;
+}
+
+.btn:hover{
+transform: scale(1.05);
+}
+
+/* --- SERVICES ---*/
+.services{
+padding: 4rem 5%;
+text-align:center;
+}
+
+
+div.services-grid{
+    color: #333;
+    }
+
+.services h2 {
+font-size: 2rem;
+margin-bottom:2rem;
+
+}
+
+.services-grid{
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 2rem;
+}
+div.card{
+    color:#333;
+}
+.card{
+    background: #fafafa;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0px 10px 5px grey;
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin: 20px 10px;
+}
+
+.card:hover{
+    transform: translate(-5px);
+    box-shadow: 0 6px 15 burlywood;
+}
+
+.card h3{
+margin-bottom: 1rem;
+color:#7d5a50 ;
+margin: 20px;
+}
+
+/* ---PROCESS ---*/
+.process{
+background: #f2f2f2;
+padding: 3rem 5%;
+text-align: center;
+margin: 10px;
+margin-inline: 150px;
+
+}
+
+
+/* --- CTA ---*/
+.cta{
+    background:#7d5a50;
+    color:white;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-inline: 150px;
+
+}
+
+.cta h2{
+    margin-bottom: 1.5rem;
+}
+
+/*---FOOTER*/
+.footer{
+    background: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.9rem;
+    margin-inline: 150px;
+}
+

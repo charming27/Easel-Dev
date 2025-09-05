@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#logo{
+    
+    width: 120px;
+    cursor: pointer;
+    padding-top: 45px;
+}
+
+#nav{
+    width: 85%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+#nav ul{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50px; 
+}
+
+#nav ul li{
+    list-style: none;
+    font-family: sans-serif;
+    margin-top: 20px;
+    font-size: 1rem;
+    padding: 20px;
+}
+
+#nav li a{
+    text-decoration: none;
+    color: white;
+}
+
+#nav li :hover{
+    color: rgba(230, 213, 190, 0.982);
+    transition: 0.5s;
+}
+.h1{
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    color: whitesmoke;
+    gap:20;
+}
+
+.container{
+    font-family: 'Trebuchet MS';
+    height: 100vh;
+    background-size: cover;
+    scroll-padding:none;
+    color: white;
+    width:100%;
+    margin: 0 auto;
+    max-width: 1320px;
+    background-position: center;
+    display:wrap;
+    justify-content: center;
+    text-align: center;
+    margin: 20;
+    margin-top: 30px;
+}
+
+div.container-1 p{
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+#h1{
+text-align: center;
+margin-bottom: 20px;
+margin-top: 20px;
+}
+
+#li-h3{
+gap: 10px;
+justify-content: space-evenly;
+text-align: center;
+margin-bottom: 20px;
+margin-top: 10px;
+}
+
+.button{
+    padding:0.8rem 1.5rem;
+    color:white;
+    border-radius: 20px;
+    background-color: transparent;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    display: flex;
+    justify-content: center;
+    transition: ease-out 0.5s;
+}
+
+.button:hover{
+    background-color:none;gap: 0,0,20;
+    display: flex;
+    color: yellow;
+    justify-content: center;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.card-section {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    background-color: bisque;
+    }
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-20px);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+  font-size: 1.2em;
+}
+
+.card p {
+  padding: 0 15px 15px;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.class{
+    background-image: url(images/6.jpg);
+    background-size: cover;
+    background-position: center;
+}
